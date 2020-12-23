@@ -40,7 +40,7 @@ const EventSchema = new Schema({
 });
 ```
 
-### Frontend: React/Node.js
+## Frontend: React/Node.js
 We will use Axios to retrieve data from the backend. We will use React and Redux to update the data in the backend and render components to the user on the browser.
 
 Technical challenges:
