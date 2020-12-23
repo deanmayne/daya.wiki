@@ -11,3 +11,5 @@ DAYA is a social planner. Inspired by the desire to stay up to date on your frie
 [Functionality & MVPs](https://github.com/deanmayne/daya/wiki/Functionality-&-MVPs) 
 
 [Technologies](https://github.com/deanmayne/daya/wiki/Technologies-&-Technical-Challenges)
+
+[Group Members & Work Breakdown](https://github.com/deanmayne/daya/wiki/Group-Members-and-Work-Breakdown)
