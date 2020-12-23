@@ -9,4 +9,5 @@ DAYA is a social planner. Inspired by the desire to stay up to date on your frie
 * Construct a web application for users to view their profile, upload personal events sorted by category (social, work, school, etc), follow friends and comment on their events.
 
 [Functionality & MVPs](https://github.com/deanmayne/daya/wiki/Functionality-&-MVPs)
+
 [Technologies](https://github.com/deanmayne/daya/wiki/Technologies-&-Technical-Challenges)
