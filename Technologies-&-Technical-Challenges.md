@@ -6,7 +6,8 @@ Daya data will be stored in a noSQL non-relational database, MongoDB, to play to
 
 ### **Models**
 
-```javascript const UserSchema = new Schema({
+```javascript 
+const UserSchema = new Schema({
   username: {
     type: String,
     required: true
