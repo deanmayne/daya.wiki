@@ -2,15 +2,15 @@
 
 - [ ] User Authorization - sign up and log in 
 
-- [ ] Event Creation - ability to add, edit, or delete calendar events 
+- [ ] Event Creation (CRUD) - ability to add, edit, or delete calendar events 
 
-- [ ] User Show - personal calendar / friends calendars
+- [ ] Calendar - personal calendar / User Show
 
-- [ ] Friends - Ability to follow other users through generated link to show page 
+- [ ] Follow/Following/Followers - Ability to follow or unfollow other users
 
 - [ ] Newsfeed - See your friends events sorted by most recent upcoming event 
 
-- [ ] Commenting - Comment on your friends calendars within Newsfeed
+- [ ] Commenting (BONUS) - Comment on your friends calendars within Newsfeed
 
 - [ ] Production README
 
